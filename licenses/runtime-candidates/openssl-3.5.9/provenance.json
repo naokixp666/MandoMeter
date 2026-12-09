@@ -1,0 +1,18 @@
+{
+  "version": "3.5.9",
+  "scope": "Upstream release-tag notices; not an independent binary provenance verification.",
+  "files": [
+    {
+      "file": "LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.9/LICENSE.txt",
+      "git_blob_sha1": "49cc83d2ee29d13453188217f0e4edd70c7f842f",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    {
+      "file": "AUTHORS.md",
+      "source": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5.9/AUTHORS.md",
+      "git_blob_sha1": "5b036a0d8358167c87c7fa275cc671cd222dcce6",
+      "sha256": "b9f638dfc06b59c2d3b808186c3b30f713805a5db390f5b77b1703ac58acb83e"
+    }
+  ]
+}

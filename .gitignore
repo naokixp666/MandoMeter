@@ -1,0 +1,19 @@
+.venv/
+/.venv314/
+__pycache__/
+*.dpapi
+*.dpapi.*.tmp
+oauth-session*.lock
+/build/
+/dist/
+
+# Local application state, diagnostics and environment secrets
+tray-settings.ini
+tray-settings-test.ini
+tray-settings.ini.lock
+tray-settings-test.ini.lock
+tray-instance*.lock
+*.log
+.env
+.env.*
+!.env.example
